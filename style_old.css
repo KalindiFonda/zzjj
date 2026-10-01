@@ -41,6 +41,38 @@ h3 {
 	font-size: 2.5em;
 }
 
+.notice {
+	margin: 0 -10px 0;
+	padding: 1.2em 1.5em;
+	background-color: #FFE0BF;
+	color: #222;
+	text-align: left;
+	font-size: 1.1em;
+	line-height: 1.5;
+}
+
+.notice > * {
+	max-width: 760px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.notice-title {
+	display: block;
+	letter-spacing: 0.1em;
+	color: #267579;
+	margin-bottom: 0.3em;
+}
+
+.notice p {
+	margin-top: 0;
+	margin-bottom: 0.6em;
+}
+
+.notice p:last-child {
+	margin-bottom: 0;
+}
+
 .dan,
 .left{
 	text-align: left;

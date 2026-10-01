@@ -175,6 +175,29 @@ p { margin: 0 0 1em; }
 .crisis__item small { color: var(--ink-muted); font-size: .9em; }
 .crisis__sep { color: var(--ink-muted); }
 
+/* ---------- Notice banner ---------- */
+.notice {
+  padding: 1rem 1.25rem;
+  background: #FFE0BF;
+  border-top: 4px solid var(--teal);
+  border-bottom: 4px solid var(--teal);
+  color: var(--ink);
+  line-height: 1.55;
+}
+.notice > * { max-width: var(--maxw); margin-left: auto; margin-right: auto; }
+.notice__title {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--teal-dark);
+  margin-bottom: .5rem;
+}
+.notice p { margin-top: 0; margin-bottom: .5em; }
+.notice p:last-child { margin-bottom: 0; }
+.notice__thanks { font-weight: 500; }
+
 /* ---------- Sections ---------- */
 .main { max-width: var(--maxw); margin: 0 auto; padding: 0 1.25rem; }
 

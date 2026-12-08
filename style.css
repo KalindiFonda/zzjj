@@ -162,12 +162,13 @@ p { margin: 0 0 1em; }
   border-left: 4px solid var(--teal-dark);
   background: var(--teal-tint);
   border-radius: var(--radius-sm);
-  font-size: .85rem;
+  font-size: .78rem;
   color: var(--ink);
-  display: flex; flex-wrap: wrap; gap: .3rem .8rem;
+  display: flex; flex-wrap: wrap; gap: .25rem .55rem;
   align-items: baseline;
-  line-height: 1.5;
+  line-height: 1.45;
 }
+@media (max-width: 760px) { .crisis { font-size: .8rem; } }
 .crisis__item {
   display: inline-flex; gap: .35rem; align-items: baseline;
   white-space: nowrap;

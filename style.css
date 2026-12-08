@@ -20,6 +20,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
+  overflow-x: clip;
   font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color: var(--ink);
   background: var(--bg);
@@ -198,6 +199,78 @@ p { margin: 0 0 1em; }
 .notice p:last-child { margin-bottom: 0; }
 .notice__thanks { font-weight: 500; }
 
+/* ---------- Photos woven into sections ---------- */
+.photo { margin: 0; }
+.photo__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: var(--card);
+}
+.photo figcaption {
+  margin-top: .5rem;
+  text-align: center;
+  font-size: .85rem;
+  color: var(--ink-muted);
+}
+
+/* O nas: text card + tall photo side by side */
+.media {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+.media__photo { min-height: 320px; }
+.media--reverse { grid-template-columns: 2fr 3fr; }
+.section--accent .media { margin-top: 0; }
+
+/* Full-width image band between sections */
+.band {
+  width: 100vw;
+  margin: 4rem calc(50% - 50vw) 0;
+  height: 320px;
+}
+.band__img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  border-left: 0; border-right: 0;
+}
+img.band__img { display: block; }
+
+/* Naročanje: nurse photo + two cards */
+.booking-grid { grid-template-columns: 1fr 1.4fr 1.4fr; }
+.booking-grid__photo { min-height: 260px; }
+@media (max-width: 800px) {
+  .booking-grid { grid-template-columns: 1fr; }
+  .booking-grid__photo { min-height: 220px; }
+}
+#spletno .muted { margin-top: 1rem; }
+
+/* Kje smo: entrance photo beside the map */
+.card--map {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+}
+.card--map #map { grid-column: 2; grid-row: 1; }
+.card--map .map__photo { grid-column: 1; grid-row: 1; display: flex; flex-direction: column; }
+.card--map .map__photo .photo__img { flex: 1; }
+.card--map > .btn { grid-column: 1 / -1; justify-self: start; margin-top: 0; }
+
+@media (max-width: 760px) {
+  .media { grid-template-columns: 1fr; }
+  .media__photo { min-height: 220px; }
+  .band { height: 200px; }
+  .card--map { grid-template-columns: 1fr; }
+  .card--map #map { grid-column: 1; grid-row: 2; }
+  .card--map .map__photo { grid-row: 1; min-height: 200px; }
+}
+
 /* ---------- Sections ---------- */
 .main { max-width: var(--maxw); margin: 0 auto; padding: 0 1.25rem; }
 
@@ -236,6 +309,7 @@ p { margin: 0 0 1em; }
   box-shadow: var(--shadow);
 }
 .card + .card { margin-top: 1rem; }
+.grid > .card + .card { margin-top: 0; }
 .card h3 { color: var(--teal-dark); margin-top: 0; }
 
 .grid { display: grid; gap: 1rem; }

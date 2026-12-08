@@ -176,11 +176,12 @@ p { margin: 0 0 1em; }
 .crisis__item a { font-weight: 600; }
 .crisis__item small { color: var(--ink-muted); font-size: .9em; }
 .crisis__sep { color: var(--ink-muted); }
+.crisis + .section { padding-top: 2.25rem; }
 
 /* ---------- Notice banner ---------- */
 .notice {
   padding: 1rem 1.25rem;
-  background: #FFE0BF;
+  background: #FFDBB0;
   border-top: 4px solid var(--teal);
   border-bottom: 4px solid var(--teal);
   color: var(--ink);
@@ -227,6 +228,9 @@ p { margin: 0 0 1em; }
 }
 .media__photo { min-height: 320px; }
 .media--reverse { grid-template-columns: 2fr 3fr; }
+/* zoomed-out photo: keep nearly the whole frame, centred against the text */
+.media__photo--natural { display: flex; align-items: center; min-height: 0; }
+.photo__img--natural { height: auto; aspect-ratio: 5 / 4; }
 .section--accent .media { margin-top: 0; }
 
 /* Full-width image band between sections */

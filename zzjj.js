@@ -33,7 +33,6 @@ const I18N = {
     'online.enarocanje.body': 'Z napotnico se lahko naročite preko državnega portala <a href="https://narocanje.ezdrav.si/" target="_blank" rel="noopener">eNaročanje</a>, kjer vidite tudi čakalne dobe.',
     'online.zvem.title': 'zVEM',
     'online.zvem.body': 'Na portalu <a href="https://zvem.ezdrav.si/" target="_blank" rel="noopener">zVEM</a> imate vpogled v svoje izvide, eRecepte in napotnice.',
-    'online.note': 'Spletne možnosti ne nadomeščajo nujne pomoči. V stiski pokličite 112 ali 116 123.',
     'crisis.label': 'V duševni stiski?',
     'crisis.text': 'Če ste v nevarnosti ali imate misli na samomor, takoj pokličite',
     'crisis.line112': 'Nujna medicinska pomoč',
@@ -91,7 +90,6 @@ const I18N = {
     'faq.a3': 'Osebni dokument ali kartico zdravstvenega zavarovanja, morebitno napotnico, seznam zdravil, ki jih jemljete, in izvide preteklih obravnav, če jih imate.',
     'faq.q4': 'Odgovorna oseba in zastopnik pacientovih pravic',
     'faq.a4': 'Odgovorna oseba za vodenje čakalnega seznama in pristojna za prvo obravnavo pacientovih pravic je Jadranka Juretić, dr. med., spec. psih., dosegljiva na 05 9933 060, zavod.juretic@gmail.com oz. v ambulanti na naslovu Prešernova cesta 53, 6310 Izola. Druga pristojna oseba je Mirjana Furlan, dr. med., spec. psih. Zastopniki pacientovih pravic so dosegljivi na spletnih straneh Ministrstva za zdravje.',
-    'faq.q5': 'Nacionalne čakalne dobe',
   },
 
   it: {
@@ -124,7 +122,6 @@ const I18N = {
     'online.enarocanje.body': 'Con l\'impegnativa potete prenotare tramite il portale nazionale <a href="https://narocanje.ezdrav.si/" target="_blank" rel="noopener">eNaročanje</a>, dove sono visibili anche i tempi d\'attesa.',
     'online.zvem.title': 'zVEM',
     'online.zvem.body': 'Sul portale <a href="https://zvem.ezdrav.si/" target="_blank" rel="noopener">zVEM</a> potete consultare i vostri referti, le ricette elettroniche e le impegnative.',
-    'online.note': 'I servizi online non sostituiscono l\'aiuto urgente. In caso di crisi chiamate il 112 o il 116 123.',
     'crisis.label': 'In situazione di crisi?',
     'crisis.text': 'Se sei in pericolo o hai pensieri suicidi, chiama subito',
     'crisis.line112': 'Pronto soccorso medico',
@@ -182,7 +179,6 @@ const I18N = {
     'faq.a3': 'Documento d\'identità o tessera sanitaria, eventuale impegnativa, elenco dei farmaci assunti e referti di precedenti visite, se disponibili.',
     'faq.q4': 'Persona responsabile e rappresentante dei diritti del paziente',
     'faq.a4': 'La persona responsabile della gestione della lista d\'attesa e competente per la prima trattazione dei diritti del paziente è Jadranka Juretić, dott.ssa in medicina, spec. psich., contattabile al 05 9933 060, a zavod.juretic@gmail.com oppure in ambulatorio in Prešernova cesta 53, 6310 Isola. Altra persona competente è Mirjana Furlan, dott.ssa in medicina, spec. psich. I rappresentanti dei diritti del paziente sono raggiungibili tramite il sito del Ministero della Sanità.',
-    'faq.q5': 'Liste d\'attesa nazionali',
   },
 
   en: {
@@ -215,7 +211,6 @@ const I18N = {
     'online.enarocanje.body': 'With a referral you can book through the national <a href="https://narocanje.ezdrav.si/" target="_blank" rel="noopener">eNaročanje</a> portal, which also shows waiting times.',
     'online.zvem.title': 'zVEM',
     'online.zvem.body': 'On the <a href="https://zvem.ezdrav.si/" target="_blank" rel="noopener">zVEM</a> portal you can view your reports, e-prescriptions and referrals.',
-    'online.note': 'Online options are not a substitute for urgent help. In a crisis call 112 or 116 123.',
     'crisis.label': 'In crisis?',
     'crisis.text': 'If you are in danger or having thoughts of suicide, call',
     'crisis.line112': 'Emergency medical services',
@@ -262,7 +257,7 @@ const I18N = {
     'about.p2': 'Scientific advances enable a modern approach that meaningfully combines psychopharmacotherapy with various psychotherapeutic methods tailored to each patient - individually or in groups. These methods improve recovery outcomes and quality of life in terms of autonomy and active participation in society.',
     'about.p3': 'We also run prevention programmes to raise awareness and reduce stigma around mental illness.',
     'about.languages': '<strong>Languages:</strong> Slovenian, Italian, English.',
-    'location.title': 'Where we are',
+    'location.title': 'Where to find us',
     'location.directions': 'Get directions ↗',
     'faq.title': 'Frequently asked questions',
     'faq.q1': 'Do I need a referral?',
@@ -273,7 +268,6 @@ const I18N = {
     'faq.a3': 'ID or health-insurance card, referral (if any), a list of medications you take, and previous medical reports if available.',
     'faq.q4': 'Responsible person & patients\' rights representative',
     'faq.a4': 'The person responsible for the waiting list and for the first-stage handling of patients\' rights is Jadranka Juretić, MD, specialist in psychiatry, reachable on 05 9933 060, zavod.juretic@gmail.com or at the practice at Prešernova cesta 53, 6310 Izola. The other authorised person is Mirjana Furlan, MD, specialist in psychiatry. Patients\' rights representatives can be found on the Ministry of Health website.',
-    'faq.q5': 'National waiting times',
   },
 };
 
